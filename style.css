@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #9c9c9c;
+}
+
+.flex-container {
+  width: 1275px;
+  height: 475px;
+  background: #5a5a5a;
+  border: 2px solid #343434;
+  border-radius: 10px;
+  margin: 114px auto 0;
+  padding: 36px 72px 36px 74px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.flex-icons-1,
+.flex-icons-2,
+.flex-icons-3 {
+  height: 121px;
+  background: #3c3b3b;
+  border-radius: 10px;
+}
+
+.flex-icons-1 {
+  width: 1111px;
+}
+
+.flex-icons-2 {
+  width: 349px;
+}
+
+.flex-icons-3 {
+  width: 523px;
+}
+
+.icons-2,
+.icons-3 {
+  display: flex;
+  justify-content: space-between;
+}
